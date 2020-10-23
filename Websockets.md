@@ -15,7 +15,7 @@ Pour remédier à ce problème, il y a eu plusieurs techniques et technologies.
 Le client envoie des requêtes au serveur toutes les 10 secondes, et si le
 serveur a quelque chose à dire, il le dit. On pourrait faire ca en elm, envoyer
 des XHR dans un `setInterval` mais c'est dégueu, ça spamme le serveur et c'est
-nul (les gens qui ont codé le chat moodle, si vous nous entendez).
+nul.
 
 ### La méthode un peu moins dégueu : le Server Sent Event
 
