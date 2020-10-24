@@ -204,3 +204,4 @@ probablement été plus simple, *but it just feels wrong*.
 ## Todos
   - support de plusieurs sockets, 
   - fermer les sockets quand les clients se déconnectent
+  - config nginx
