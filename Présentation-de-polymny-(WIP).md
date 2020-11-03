@@ -7,6 +7,9 @@ Cas d'usage:
 - Réaliser un cours vidéo à partir d'une présentation PDF. Classe inversé
 - Réaliser des vidéos  pour MOOC/SPOC
 - Via Moodle fournir une ressource vidéo aux étudiants
+
+Exemple de lien  du serveur vidéo: https://video.polymny.studio/?v=971181dd-ecb3-4406-b193-07d6bd9be587/ 
+Seul les personnes possédant ce lien peuvent lire la vidéo. 
  
 Features de polymny:
 - Tourne sur un navigateur web --> aucun outil à installer
@@ -14,6 +17,9 @@ Features de polymny:
 - Enregistrement simple à partir d'une webcam 
 - Organiser l'enregistrement de la capsule planche par planche ou par groupe de planche
 - Utiliser un prompteur comme aide aux enregistrements. 
+- Choix entre l'incrustation de la vidéo issue de la webcam ou audio seul
+- Choisir la position de la webcam globalement ou par groupe de planche
+
 
 
 
