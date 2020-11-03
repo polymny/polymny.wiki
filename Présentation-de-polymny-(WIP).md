@@ -19,7 +19,8 @@ Features de polymny:
 - Utiliser un prompteur comme aide aux enregistrements. 
 - Choix entre l'incrustation de la vidéo issue de la webcam ou audio seul
 - Choisir la position de la webcam globalement ou par groupe de planche
-- Gestion de capsule vidéo. Organisation de capsule par Projet
+
+## Gestion de capsule vidéo. Organisation de capsule par Projet
 
 
 
