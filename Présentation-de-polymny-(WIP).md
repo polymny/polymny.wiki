@@ -22,6 +22,7 @@ Features de polymny:
 
 ## Gestion de capsule vidéo. Organisation de capsule par Projet
 
+[Project and capsules](resources/PorjectManagement.png)
 
 
 
