@@ -28,7 +28,7 @@ Features de polymny:
 
 
 
-[[resources/PorjectManagement.png|alt=Project and capsules]]
+[[resources/projectManagement.png|alt=Project and capsules]]
 
 
 
