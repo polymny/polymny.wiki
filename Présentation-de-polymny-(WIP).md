@@ -5,7 +5,7 @@ La vidéo réalisé est publiée sur un serveur vidéo: on peut la partager à p
 
 # Des exemples rapides:
 
-<video src="resources/bonjour.mp4" width="320" height="200" controls preload></video>
+[[resources/bonjour.gif|alt=Exexmples]]
 
 Cas d'usage:
 - Réaliser un cours vidéo à partir d'une présentation PDF. Classe inversé
