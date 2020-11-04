@@ -20,12 +20,20 @@ Features de polymny:
 
 [[resources/edtionGos.png|alt=Groupe de planche]]
 
-##Utiliser un prompteur comme aide aux enregistrements.
+## Utiliser un prompteur comme aide aux enregistrements.
 
 [[resources/prompteur1.png|alt=Affichage du prompteur]]
 
 - Choix entre l'incrustation de la vidéo issue de la webcam ou audio seul
-- Choisir la position de la webcam globalement ou par groupe de planche
+
+## Choisir la position de la webcam globalement ou par groupe de planche
+
+On peut choisir d'incruster le retour cmaéra où l'on veut
+[[resources/productionWithVideo.png|alt=Production ]]
+
+ou bien n'avoir que l'audio
+[[resources/productionAudioOnly.png|alt="Seulement l'audio" ]]
+
 
 ## Gestion de capsule vidéo. Organisation de capsule par Projet
 
