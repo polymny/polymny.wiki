@@ -7,13 +7,26 @@ La vidéo réalisé est publiée sur un serveur vidéo: on peut la partager à p
 
 [[resources/bonjour.gif|alt=Exexmples]]
 
-Cas d'usage:
-- Réaliser un cours vidéo à partir d'une présentation PDF. Classe inversé
-- Réaliser des vidéos  pour MOOC/SPOC
-- Via Moodle fournir une ressource vidéo aux étudiants
+
+## Que fait polymny.studio ?
+
+[[resources/bigPicture.png|alt=Vue générale]]
+
+A partir d'un présentation au format PDF vous simplifie la création et la distribution d'une capsule vidéo.
+L'outil permet par des étapes simples:
+  - Préparer la présentation PDF en vue de la création de la capsule vidéo. Ajouter des resources vidéos, grouper des planches, supprimer des planches, ...
+  - Se filmer  avec une webcam planche par planche. L'outil permet de facilement recommencer un enregistrement sans avoir à tourt reprendre. On peut aussi s'aider d'un prompteur pour de la lecture de texte.
+  - Produire une capsule. Choisir ou positionner la webcam sur une planhe ou bien de n'activer que la voix sur une planche.
+  - Publier la capsule. L'outil ajoute la capsule dans un serveur vidéo. On peut alors diffuser la vidéo par un simple lien.
 
 Exemple de lien  du serveur vidéo: https://video.polymny.studio/?v=971181dd-ecb3-4406-b193-07d6bd9be587/
 Seul les personnes possédant ce lien peuvent lire la vidéo.
+
+
+## Cas d'usage:
+- Réaliser un cours vidéo à partir d'une présentation PDF. Classe inversé
+- Réaliser des vidéos  pour MOOC/SPOC
+- Via Moodle fournir une ressource vidéo aux étudiants
 
 # Features de polymny:
 - Tourne sur un navigateur web --> aucun outil à installer
