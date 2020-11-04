@@ -5,7 +5,6 @@ La vidéo réalisé est publiée sur un serveur vidéo: on peut la partager à p
 
 # Des exemples rapides:
 
-[[resources/bonjour.mp4|alt=Vidéos exemples]]
 <video src="resources/bonjour.mp4" width="320" height="200" controls preload></video>
 
 Cas d'usage:
