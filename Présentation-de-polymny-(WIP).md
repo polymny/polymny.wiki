@@ -23,14 +23,27 @@ Exemple de lien  du serveur vidéo: https://video.polymny.studio/?v=971181dd-ecb
 Seul les personnes possédant ce lien peuvent lire la vidéo.
 
 
-## Cas d'usage:
+# Cas d'usage:
+
 - Réaliser un cours vidéo à partir d'une présentation PDF. Classe inversé
 - Réaliser des vidéos  pour MOOC/SPOC
 - Via Moodle fournir une ressource vidéo aux étudiants
 
 # Features de polymny:
-- Tourne sur un navigateur web --> aucun outil à installer
-- Partage facile de la vidéo réalisée
+
+## Tourne sur un navigateur web
+
+Polymny est un serice 100 % web. Il ne dépend pas d'un système d'exploitation. Et pas d'installation
+de logiciel à faire.
+
+## Partage facile de la vidéo réalisée
+
+
+[[resources/publier.png|alt=Publier une vidéo]]
+
+On peut publier la capsule vidéo en ligne. Du coup: pas de manipulation de fichier video lourd.
+En voyer un lien suffit pour diffuser la vidéo.
+
 - Enregistrement simple à partir d'une webcam
 
 ## Organiser l'enregistrement de la capsule planche par planche ou par groupe de planche
