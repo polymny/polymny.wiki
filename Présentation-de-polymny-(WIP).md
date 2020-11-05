@@ -55,6 +55,7 @@ Suivant les usages on peut réalsier les enregistrements planche par planche.  M
 ## Utiliser un prompteur comme aide aux enregistrements.
 
 [[resources/prompteur1.png|alt=Affichage du prompteur]]
+Lors d'un enregistrement, un prompteur peeut d'afficher pour aider à la diction du popos associé à une planche.
 
 
 ## Choisir la position de la webcam globalement ou par groupe de planche
@@ -68,11 +69,18 @@ ou bien n'avoir que l'audio
 
 ## Gestion de capsule vidéo. Organisation de capsule par Projet
 
-
 [[resources/projectManagement.png|alt=Project and capsules]]
+
+Polymny vous permet d'organsier vos capsules videos, et de les regrouper par projet.
+
 
 ## Utiliser le studio de l'équipe Reva/Irit à l'ENSEEIHT
 
+Vous avez bezsoin de prise de vue de meilleure qualité? Un son plus limpide ?
+D'effet de type fond vert et détourage ? Un studio est à votre disposition
+à l'ENSEEIHT à Toulouse.
+Envoyez nous un mail à contatcter@polymny.studio, pour plus de détails sur cette
+prestation et son coût.
 
 
 
