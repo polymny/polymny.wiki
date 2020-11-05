@@ -42,13 +42,15 @@ de logiciel à faire.
 [[resources/publier.png|alt=Publier une vidéo]]
 
 On peut publier la capsule vidéo en ligne. Du coup: pas de manipulation de fichier video lourd.
-En voyer un lien suffit pour diffuser la vidéo.
+Partager un lien suffit pour diffuser la vidéo.
 
 - Enregistrement simple à partir d'une webcam
 
 ## Organiser l'enregistrement de la capsule planche par planche ou par groupe de planche
 
 [[resources/edtionGos.png|alt=Groupe de planche]]
+
+Suivant les usages on peut réalsier les enregistrements planche par planche.  Mais aussi par groupe de planche: ceci permet d'expliciter une idée plus en détail, ou cadencer l'affichage des items d'une liste à puce.
 
 ## Utiliser un prompteur comme aide aux enregistrements.
 
