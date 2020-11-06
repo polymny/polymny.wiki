@@ -41,7 +41,7 @@ de logiciel à faire.
 
 [[resources/recording.png | alt=S'enregistrer ]]
 
-Enregistrer vous depuis votre webcam. Inteface intuitive et épuré pour s'enrgister au tant de fois que nécéssaire et garder le meilleur enregsitrement?
+Enregistrer vous depuis votre webcam. Interface intuitive et épurée pour s'enregistrer autant de fois que nécessaire et garder le meilleur shoot.
 
 ## Partage facile de la vidéo réalisée
 
