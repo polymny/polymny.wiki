@@ -37,11 +37,11 @@ Polymny est un serice 100 % web. Il ne dépend pas d'un système d'exploitation.
 de logiciel à faire.
 
 
-## Enregistement facile
+## Enregistrement facile
 
 [[resources/recording.png | alt=S'enregistrer ]]
 
-Enregistrer vous depuis votre webcam. Interface intuitive et épurée pour s'enregistrer autant de fois que nécessaire et garder le meilleur shoot.
+Enregistrez vous depuis votre webcam. Interface intuitive et épurée pour s'enregistrer autant de fois que nécessaire et garder le meilleur shoot.
 
 ## Partage facile de la vidéo réalisée
 
@@ -51,7 +51,7 @@ Enregistrer vous depuis votre webcam. Interface intuitive et épurée pour s'enr
 On peut publier la capsule vidéo en ligne. Du coup: pas de manipulation de fichier video lourd.
 Partager un lien suffit pour diffuser la vidéo.
 
-- Enregistrement simple à partir d'une webcam
+
 
 ## Organiser l'enregistrement de la capsule planche par planche ou par groupe de planche
 
