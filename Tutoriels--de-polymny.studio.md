@@ -19,6 +19,6 @@
 
 ## Étape 5 : Utiliser le prompteur
 
-[![Choisir les options de production](https://video.polymny.studio/?b8edf9bc-5ebc-4c9e-8b3b-af4c50fbb6f1/poster.png)](https://video.polymny.studio/?v=b8edf9bc-5ebc-4c9e-8b3b-af4c50fbb6f1/)
+[![Choisir les options de production](https://video.polymny.studio/b8edf9bc-5ebc-4c9e-8b3b-af4c50fbb6f1/poster.png)](https://video.polymny.studio/?v=b8edf9bc-5ebc-4c9e-8b3b-af4c50fbb6f1/)
 
        
