@@ -12,9 +12,13 @@ Si vous estimez, après avoir contacté cette adresse, que votre demande n'a pas
 Contacter le DPD par voie électronique : dpd@inp-toulouse.fr
 
 Contacter le DPD par courrier postal :
+
 Délégué à la protection des données 
+
 DSIN, Toulouse INP
+
 6 allée Emile Monso
+
 31400 Toulouse
 
 
