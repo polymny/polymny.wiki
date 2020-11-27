@@ -8,7 +8,7 @@ Depuis la vue produire,
 [[resources/dlVideo1.png|alt= Télécharger une vidéo  depuis la vue Produire]]
 
 ou bien directement sur la page d'acceuil,
-[[resources/dlVideo1.png|alt= Télécharger une vidéo  depuis la vue Produire]]
+[[resources/dlVideo2.png|alt= Télécharger une vidéo  depuis la vue Produire]]
 
 ## Ajout d'un lien vers la documentation
 
