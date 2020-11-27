@@ -20,7 +20,7 @@ Les tutoriels et aides de polymny sont directement consultable à partir de l'es
 
 Il est possible de rajouter une nouvelle planche (au format PDF ou image) dans chaque groupe de planche.
 
-[[resources/addSlide.png|alt= Ajut de planches]]
+[[resources/addSlide1.png|alt= Ajut de planches]]
 
 ## Corrections de bugs
 * Ajout d'une indication "Téléchargement et transcodage en cours" lorsqu'on ajoute une vidéo supplémentaire. Rajouter une vidéo peut être un peu long car il faut la copier vers le serveur puis la transcoder.
